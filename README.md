@@ -21,6 +21,21 @@ Build a small data-driven website to practice React / Next.js basics.
 - status
 - note
 
+- ## Initial Tools
+
+The first version will start with these tools:
+
+- ChatGPT
+- Codex
+- Claude
+- Cursor
+- Vercel
+- GitHub
+- Perplexity
+- Canva
+- Linear
+- Notion
+
 ## Roadmap
 - Add static tool data
 - Render tool cards
