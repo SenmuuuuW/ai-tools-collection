@@ -1,47 +1,50 @@
 # AI Tools Collection
 
-## Purpose
-A simple collection of AI tools I use, tried, or want to try.
+Live Demo: https://ai-tools-collection.vercel.app/
 
-## Goal
-Build a small data-driven website to practice React / Next.js basics.
+## Purpose
+
+AI Tools Collection is my personal AI builder stack.
+
+It is not a generic AI tools directory. It is a map of the tools I actually use while learning AI, building small projects, and documenting the journey.
+
+## Current Features
+
+- Personal tool cards
+- Search
+- Category filter
+- Status filter
+- Responsive dark minimal UI
+
+## Current Tools
+
+- ChatGPT / GPT
+- Gemini
+- Google AI Studio
+- GitHub
+- X
+- Vercel
 
 ## Tech Stack
+
 - Next.js
 - TypeScript
 - Tailwind CSS
 - Vercel
 
-## Data Fields
-- name
-- category
-- description
-- useCase
-- link
-- status
-- note
+## What I Learned
 
-- ## Initial Tools
-
-The first version will start with these tools:
-
-- ChatGPT
-- Codex
-- Claude
-- Cursor
-- Vercel
-- GitHub
-- Perplexity
-- Canva
-- Linear
-- Notion
+- Data rendering
+- Reusable components
+- Search/filter logic
+- Product direction matters
 
 ## Roadmap
-- Add static tool data
-- Render tool cards
-- Add search
-- Add category filter
-- Deploy to Vercel
+
+- Add more tools only when I actually use them
+- Improve notes
+- Maybe add sorting later
 
 ## Status
-Day 5: project foundation
+
+v1 shipped
