@@ -1,4 +1,4 @@
-import { ToolCard } from "../components/ToolCard";
+import { ToolExplorer } from "../components/ToolExplorer";
 import { tools } from "../data/tools";
 
 export default function Home() {
@@ -48,11 +48,7 @@ export default function Home() {
           </section>
         </div>
 
-        <section className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-          {tools.map((tool) => (
-            <ToolCard key={tool.name} tool={tool} />
-          ))}
-        </section>
+        <ToolExplorer tools={tools} />
       </section>
     </main>
   );
